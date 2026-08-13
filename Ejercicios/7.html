@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num = parseInt(prompt("Ingrese un numero"));
+        let original = num;
+        let suma = 0;
+
+        while(num > 0){
+            suma += num % 10;
+            num = Math.floor(num / 10);
+        }
+
+        alert("La suma de los dígitos de " + original + " es igual a " + suma);
+    </script>
+</body>
+</html>
